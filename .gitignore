@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Logs
+*.csv
+!data/symbipredict_2022.csv
+# We keep the main dataset as requested, but ignore intermediate matrices if desired.
+# Actually, the user might want the processed matrices too. I'll include them for now.
+
+# OS
+.DS_Store

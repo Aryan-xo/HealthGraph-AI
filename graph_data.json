@@ -1,0 +1,5018 @@
+{
+    "nodes": [
+        {
+            "id": "AIDS",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Acne",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Alcoholic Hepatitis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Allergy",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Arthritis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Bronchial Asthma",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Cervical Spondylosis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Chickenpox",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Chronic Cholestasis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Common Cold",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Dengue",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Diabetes ",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Dimorphic Hemmorhoids (piles)",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Drug Reaction",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Fungal Infection",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "GERD",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Gastroenteritis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Heart Attack",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hepatitis A",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hepatitis B",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hepatitis C",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hepatitis D",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hepatitis E",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hypertension ",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hyperthyroidism",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hypoglycemia",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Hypothyroidism",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Impetigo",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Jaundice",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Malaria",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Migraine",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Osteoarthritis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Paralysis (brain hemorrhage)",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Peptic Ulcer Disease",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Pneumonia",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Psoriasis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Tuberculosis",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Typhoid",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Urinary Tract Infection",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Varicose Veins",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "Vertigo",
+            "group": "disease",
+            "radius": 15
+        },
+        {
+            "id": "itching",
+            "group": "symptom",
+            "radius": 6.378754283410602
+        },
+        {
+            "id": "skin_rash",
+            "group": "symptom",
+            "radius": 6.59846805079621
+        },
+        {
+            "id": "nodal_skin_eruptions",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "continuous_sneezing",
+            "group": "symptom",
+            "radius": 5.451521870590607
+        },
+        {
+            "id": "shivering",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "chills",
+            "group": "symptom",
+            "radius": 6.622656722434993
+        },
+        {
+            "id": "joint_pain",
+            "group": "symptom",
+            "radius": 6.390848619229994
+        },
+        {
+            "id": "stomach_pain",
+            "group": "symptom",
+            "radius": 5.451521870590607
+        },
+        {
+            "id": "acidity",
+            "group": "symptom",
+            "radius": 5.451521870590607
+        },
+        {
+            "id": "ulcers_on_tongue",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "muscle_wasting",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "vomiting",
+            "group": "symptom",
+            "radius": 8.892360411207418
+        },
+        {
+            "id": "burning_micturition",
+            "group": "symptom",
+            "radius": 5.439427534771215
+        },
+        {
+            "id": "spotting_ urination",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "fatigue",
+            "group": "symptom",
+            "radius": 8.928643418665592
+        },
+        {
+            "id": "weight_gain",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "anxiety",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "cold_hands_and_feets",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "mood_swings",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "weight_loss",
+            "group": "symptom",
+            "radius": 5.927232412819996
+        },
+        {
+            "id": "restlessness",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "lethargy",
+            "group": "symptom",
+            "radius": 5.927232412819996
+        },
+        {
+            "id": "patches_in_throat",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "irregular_sugar_level",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "cough",
+            "group": "symptom",
+            "radius": 6.146946180205604
+        },
+        {
+            "id": "high_fever",
+            "group": "symptom",
+            "radius": 7.769602902640597
+        },
+        {
+            "id": "sunken_eyes",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "breathlessness",
+            "group": "symptom",
+            "radius": 5.915138077000605
+        },
+        {
+            "id": "sweating",
+            "group": "symptom",
+            "radius": 6.378754283410602
+        },
+        {
+            "id": "dehydration",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "indigestion",
+            "group": "symptom",
+            "radius": 5.451521870590607
+        },
+        {
+            "id": "headache",
+            "group": "symptom",
+            "radius": 7.305986696230598
+        },
+        {
+            "id": "yellowish_skin",
+            "group": "symptom",
+            "radius": 6.854464825639992
+        },
+        {
+            "id": "dark_urine",
+            "group": "symptom",
+            "radius": 6.159040516024995
+        },
+        {
+            "id": "nausea",
+            "group": "symptom",
+            "radius": 7.330175367869382
+        },
+        {
+            "id": "loss_of_appetite",
+            "group": "symptom",
+            "radius": 7.342269703688773
+        },
+        {
+            "id": "pain_behind_the_eyes",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "back_pain",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "constipation",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "abdominal_pain",
+            "group": "symptom",
+            "radius": 7.0983672646643825
+        },
+        {
+            "id": "diarrhoea",
+            "group": "symptom",
+            "radius": 6.146946180205604
+        },
+        {
+            "id": "mild_fever",
+            "group": "symptom",
+            "radius": 5.719612981253779
+        },
+        {
+            "id": "yellow_urine",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "yellowing_of_eyes",
+            "group": "symptom",
+            "radius": 6.6589397298931665
+        },
+        {
+            "id": "acute_liver_failure",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "swelling_of_stomach",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "swelled_lymph_nodes",
+            "group": "symptom",
+            "radius": 5.707518645434388
+        },
+        {
+            "id": "malaise",
+            "group": "symptom",
+            "radius": 6.427131626688167
+        },
+        {
+            "id": "blurred_and_distorted_vision",
+            "group": "symptom",
+            "radius": 5.695424309614997
+        },
+        {
+            "id": "phlegm",
+            "group": "symptom",
+            "radius": 5.719612981253779
+        },
+        {
+            "id": "throat_irritation",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "redness_of_eyes",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "sinus_pressure",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "runny_nose",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "congestion",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "chest_pain",
+            "group": "symptom",
+            "radius": 6.415037290868776
+        },
+        {
+            "id": "weakness_in_limbs",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "fast_heart_rate",
+            "group": "symptom",
+            "radius": 5.47571054222939
+        },
+        {
+            "id": "pain_during_bowel_movements",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "pain_in_anal_region",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "bloody_stool",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "irritation_in_anus",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "neck_pain",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "dizziness",
+            "group": "symptom",
+            "radius": 5.683329973795606
+        },
+        {
+            "id": "cramps",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "bruising",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "obesity",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "swollen_legs",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "swollen_blood_vessels",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "puffy_face_and_eyes",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "enlarged_thyroid",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "brittle_nails",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "swollen_extremeties",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "excessive_hunger",
+            "group": "symptom",
+            "radius": 5.939326748639387
+        },
+        {
+            "id": "extra_marital_contacts",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "drying_and_tingling_lips",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "slurred_speech",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "knee_pain",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "hip_joint_pain",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "muscle_weakness",
+            "group": "symptom",
+            "radius": 5.47571054222939
+        },
+        {
+            "id": "stiff_neck",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "swelling_joints",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "movement_stiffness",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "spinning_movements",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "loss_of_balance",
+            "group": "symptom",
+            "radius": 5.695424309614997
+        },
+        {
+            "id": "unsteadiness",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "weakness_of_one_body_side",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "loss_of_smell",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "bladder_discomfort",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "foul_smell_of urine",
+            "group": "symptom",
+            "radius": 5.207619431566217
+        },
+        {
+            "id": "continuous_feel_of_urine",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "passage_of_gases",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "internal_itching",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "toxic_look_(typhos)",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "depression",
+            "group": "symptom",
+            "radius": 5.47571054222939
+        },
+        {
+            "id": "irritability",
+            "group": "symptom",
+            "radius": 5.96351542027817
+        },
+        {
+            "id": "muscle_pain",
+            "group": "symptom",
+            "radius": 5.96351542027817
+        },
+        {
+            "id": "altered_sensorium",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "red_spots_over_body",
+            "group": "symptom",
+            "radius": 5.47571054222939
+        },
+        {
+            "id": "belly_pain",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "abnormal_menstruation",
+            "group": "symptom",
+            "radius": 5.487804878048781
+        },
+        {
+            "id": "dischromic _patches",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "watering_from_eyes",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "increased_appetite",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "polyuria",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "family_history",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "mucoid_sputum",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "rusty_sputum",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "lack_of_concentration",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "visual_disturbances",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "receiving_blood_transfusion",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "receiving_unsterile_injections",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "coma",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "stomach_bleeding",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "distention_of_abdomen",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "history_of_alcohol_consumption",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "fluid_overload.1",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "blood_in_sputum",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "prominent_veins_on_calf",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "palpitations",
+            "group": "symptom",
+            "radius": 5.2439024390243905
+        },
+        {
+            "id": "painful_walking",
+            "group": "symptom",
+            "radius": 5.4636162064099985
+        },
+        {
+            "id": "pus_filled_pimples",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "blackheads",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "scurring",
+            "group": "symptom",
+            "radius": 5.219713767385608
+        },
+        {
+            "id": "skin_peeling",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "silver_like_dusting",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "small_dents_in_nails",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "inflammatory_nails",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "blister",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "red_sore_around_nose",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        },
+        {
+            "id": "yellow_crust_ooze",
+            "group": "symptom",
+            "radius": 5.231808103204999
+        }
+    ],
+    "links": [
+        {
+            "source": "AIDS",
+            "target": "muscle_wasting",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "AIDS",
+            "target": "patches_in_throat",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "AIDS",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "AIDS",
+            "target": "extra_marital_contacts",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Acne",
+            "target": "skin_rash",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Acne",
+            "target": "pus_filled_pimples",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Acne",
+            "target": "blackheads",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Acne",
+            "target": "scurring",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "swelling_of_stomach",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "distention_of_abdomen",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "history_of_alcohol_consumption",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Alcoholic Hepatitis",
+            "target": "fluid_overload.1",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Allergy",
+            "target": "continuous_sneezing",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Allergy",
+            "target": "shivering",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Allergy",
+            "target": "chills",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Allergy",
+            "target": "watering_from_eyes",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Arthritis",
+            "target": "muscle_weakness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Arthritis",
+            "target": "stiff_neck",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Arthritis",
+            "target": "swelling_joints",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Arthritis",
+            "target": "movement_stiffness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Arthritis",
+            "target": "painful_walking",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "fatigue",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "cough",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "breathlessness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "family_history",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Bronchial Asthma",
+            "target": "mucoid_sputum",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Cervical Spondylosis",
+            "target": "back_pain",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Cervical Spondylosis",
+            "target": "weakness_in_limbs",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Cervical Spondylosis",
+            "target": "neck_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Cervical Spondylosis",
+            "target": "dizziness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Cervical Spondylosis",
+            "target": "loss_of_balance",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "skin_rash",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "lethargy",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "mild_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "swelled_lymph_nodes",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "malaise",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "red_spots_over_body",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "yellowing_of_eyes",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "continuous_sneezing",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "chills",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "cough",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "swelled_lymph_nodes",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "malaise",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "phlegm",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "throat_irritation",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "redness_of_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "sinus_pressure",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "runny_nose",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "congestion",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "chest_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Common Cold",
+            "target": "muscle_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "skin_rash",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "chills",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "headache",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "nausea",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "loss_of_appetite",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "pain_behind_the_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "back_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "malaise",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "muscle_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dengue",
+            "target": "red_spots_over_body",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "weight_loss",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "restlessness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "lethargy",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "irregular_sugar_level",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "blurred_and_distorted_vision",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "obesity",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "excessive_hunger",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "increased_appetite",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Diabetes ",
+            "target": "polyuria",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dimorphic Hemmorhoids (piles)",
+            "target": "constipation",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dimorphic Hemmorhoids (piles)",
+            "target": "pain_during_bowel_movements",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dimorphic Hemmorhoids (piles)",
+            "target": "pain_in_anal_region",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dimorphic Hemmorhoids (piles)",
+            "target": "bloody_stool",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Dimorphic Hemmorhoids (piles)",
+            "target": "irritation_in_anus",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Drug Reaction",
+            "target": "itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Drug Reaction",
+            "target": "skin_rash",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Drug Reaction",
+            "target": "stomach_pain",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Drug Reaction",
+            "target": "burning_micturition",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Drug Reaction",
+            "target": "spotting_ urination",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Fungal Infection",
+            "target": "itching",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Fungal Infection",
+            "target": "skin_rash",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Fungal Infection",
+            "target": "nodal_skin_eruptions",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Fungal Infection",
+            "target": "dischromic _patches",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "stomach_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "acidity",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "ulcers_on_tongue",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "vomiting",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "cough",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "GERD",
+            "target": "chest_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Gastroenteritis",
+            "target": "vomiting",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Gastroenteritis",
+            "target": "sunken_eyes",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Gastroenteritis",
+            "target": "dehydration",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Gastroenteritis",
+            "target": "diarrhoea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Heart Attack",
+            "target": "vomiting",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Heart Attack",
+            "target": "breathlessness",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Heart Attack",
+            "target": "sweating",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Heart Attack",
+            "target": "chest_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "dark_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "diarrhoea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "mild_fever",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "yellowing_of_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "muscle_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "lethargy",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "dark_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "yellow_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "yellowing_of_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "malaise",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "receiving_blood_transfusion",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "receiving_unsterile_injections",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "yellowing_of_eyes",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "family_history",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "dark_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "loss_of_appetite",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "yellowing_of_eyes",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "dark_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "loss_of_appetite",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "abdominal_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "yellowing_of_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "acute_liver_failure",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "coma",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "stomach_bleeding",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypertension ",
+            "target": "headache",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypertension ",
+            "target": "chest_pain",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypertension ",
+            "target": "dizziness",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypertension ",
+            "target": "loss_of_balance",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypertension ",
+            "target": "lack_of_concentration",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "mood_swings",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "weight_loss",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "restlessness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "sweating",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "diarrhoea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "fast_heart_rate",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "excessive_hunger",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "muscle_weakness",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "irritability",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hyperthyroidism",
+            "target": "abnormal_menstruation",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "anxiety",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "sweating",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "blurred_and_distorted_vision",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "excessive_hunger",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "drying_and_tingling_lips",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "slurred_speech",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "irritability",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypoglycemia",
+            "target": "palpitations",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "fatigue",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "weight_gain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "cold_hands_and_feets",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "mood_swings",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "lethargy",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "dizziness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "puffy_face_and_eyes",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "enlarged_thyroid",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "brittle_nails",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "swollen_extremeties",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "depression",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "irritability",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Hypothyroidism",
+            "target": "abnormal_menstruation",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Impetigo",
+            "target": "skin_rash",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Impetigo",
+            "target": "high_fever",
+            "value": 0.8512396694214877,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Impetigo",
+            "target": "blister",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Impetigo",
+            "target": "red_sore_around_nose",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Impetigo",
+            "target": "yellow_crust_ooze",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "weight_loss",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "yellowish_skin",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "dark_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Jaundice",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "chills",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "sweating",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "diarrhoea",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Malaria",
+            "target": "muscle_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "acidity",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "indigestion",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "blurred_and_distorted_vision",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "excessive_hunger",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "stiff_neck",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "depression",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "irritability",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Migraine",
+            "target": "visual_disturbances",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "neck_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "knee_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "hip_joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "swelling_joints",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Osteoarthritis",
+            "target": "painful_walking",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Paralysis (brain hemorrhage)",
+            "target": "vomiting",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Paralysis (brain hemorrhage)",
+            "target": "headache",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Paralysis (brain hemorrhage)",
+            "target": "weakness_of_one_body_side",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Paralysis (brain hemorrhage)",
+            "target": "altered_sensorium",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "indigestion",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "loss_of_appetite",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "passage_of_gases",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Peptic Ulcer Disease",
+            "target": "internal_itching",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "chills",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "cough",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "breathlessness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "sweating",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "malaise",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "phlegm",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "chest_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "fast_heart_rate",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "rusty_sputum",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "skin_rash",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "joint_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "skin_peeling",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "silver_like_dusting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "small_dents_in_nails",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Psoriasis",
+            "target": "inflammatory_nails",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "chills",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "weight_loss",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "cough",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "high_fever",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "breathlessness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "sweating",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "loss_of_appetite",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "mild_fever",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "yellowing_of_eyes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "swelled_lymph_nodes",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "malaise",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "phlegm",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "chest_pain",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Tuberculosis",
+            "target": "blood_in_sputum",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "chills",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "fatigue",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "high_fever",
+            "value": 1.0,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "constipation",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "abdominal_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "diarrhoea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "toxic_look_(typhos)",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Typhoid",
+            "target": "belly_pain",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Urinary Tract Infection",
+            "target": "burning_micturition",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Urinary Tract Infection",
+            "target": "bladder_discomfort",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Urinary Tract Infection",
+            "target": "foul_smell_of urine",
+            "value": 0.8512396694214877,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Urinary Tract Infection",
+            "target": "continuous_feel_of_urine",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "fatigue",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "cramps",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "bruising",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "obesity",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "swollen_legs",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "swollen_blood_vessels",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Varicose Veins",
+            "target": "prominent_veins_on_calf",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "vomiting",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "headache",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "nausea",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "spinning_movements",
+            "value": 0.9008264462809917,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "loss_of_balance",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "Vertigo",
+            "target": "unsteadiness",
+            "value": 0.9504132231404959,
+            "type": "disease-symptom"
+        },
+        {
+            "source": "skin_rash",
+            "target": "red_spots_over_body",
+            "value": 0.48135904061630963,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "nodal_skin_eruptions",
+            "target": "dischromic _patches",
+            "value": 0.8874350499557551,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "shivering",
+            "value": 0.6097863512160977,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "chills",
+            "value": 0.44670216010455327,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "throat_irritation",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "redness_of_eyes",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "sinus_pressure",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "runny_nose",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "congestion",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "loss_of_smell",
+            "value": 0.6893461555098199,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "continuous_sneezing",
+            "target": "watering_from_eyes",
+            "value": 0.6097863512160976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "shivering",
+            "target": "watering_from_eyes",
+            "value": 0.8874350499557552,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "chills",
+            "target": "cough",
+            "value": 0.40262925963006335,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "chills",
+            "target": "high_fever",
+            "value": 0.5412828035781636,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "chills",
+            "target": "malaise",
+            "value": 0.5112941889252639,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "chills",
+            "target": "phlegm",
+            "value": 0.5946316621283189,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "chills",
+            "target": "muscle_pain",
+            "value": 0.4843979152986335,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "joint_pain",
+            "target": "dark_urine",
+            "value": 0.4495258649441766,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stomach_pain",
+            "target": "acidity",
+            "value": 0.4342778355800841,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stomach_pain",
+            "target": "ulcers_on_tongue",
+            "value": 0.6495211603130515,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stomach_pain",
+            "target": "burning_micturition",
+            "value": 0.4128003992338379,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stomach_pain",
+            "target": "spotting_ urination",
+            "value": 0.6097863512160966,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acidity",
+            "target": "ulcers_on_tongue",
+            "value": 0.609786351216097,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acidity",
+            "target": "indigestion",
+            "value": 0.4623301743116506,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acidity",
+            "target": "stiff_neck",
+            "value": 0.45529837388568745,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acidity",
+            "target": "depression",
+            "value": 0.44852314272325544,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acidity",
+            "target": "visual_disturbances",
+            "value": 0.6697020466072207,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_wasting",
+            "target": "patches_in_throat",
+            "value": 0.8874350499557551,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_wasting",
+            "target": "extra_marital_contacts",
+            "value": 0.8874350499557547,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "vomiting",
+            "target": "nausea",
+            "value": 0.5251818381201114,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "vomiting",
+            "target": "abdominal_pain",
+            "value": 0.4800325605995108,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "burning_micturition",
+            "target": "spotting_ urination",
+            "value": 0.618614256701679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "burning_micturition",
+            "target": "bladder_discomfort",
+            "value": 0.640122487199721,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "burning_micturition",
+            "target": "foul_smell_of urine",
+            "value": 0.5964198352465993,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "burning_micturition",
+            "target": "continuous_feel_of_urine",
+            "value": 0.640122487199721,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "fatigue",
+            "target": "high_fever",
+            "value": 0.41246094392653593,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "fatigue",
+            "target": "malaise",
+            "value": 0.46473417408930384,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "cold_hands_and_feets",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "mood_swings",
+            "value": 0.6604419678777976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "lethargy",
+            "value": 0.45416260442675976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "dizziness",
+            "value": 0.5369626202515739,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "puffy_face_and_eyes",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "enlarged_thyroid",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "brittle_nails",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "swollen_extremeties",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "depression",
+            "value": 0.6892902258194515,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "irritability",
+            "value": 0.471767084291612,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_gain",
+            "target": "abnormal_menstruation",
+            "value": 0.680259351867157,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "blurred_and_distorted_vision",
+            "value": 0.5318862896589753,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "excessive_hunger",
+            "value": 0.47844178826101824,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "drying_and_tingling_lips",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "slurred_speech",
+            "value": 0.9742876801529898,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "irritability",
+            "value": 0.47176708429161196,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "anxiety",
+            "target": "palpitations",
+            "value": 0.9742876801529898,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "mood_swings",
+            "value": 0.6604419678777976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "lethargy",
+            "value": 0.45416260442675976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "dizziness",
+            "value": 0.5369626202515739,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "puffy_face_and_eyes",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "enlarged_thyroid",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "brittle_nails",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "swollen_extremeties",
+            "value": 0.9742876801529894,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "depression",
+            "value": 0.6892902258194515,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "irritability",
+            "value": 0.4717670842916119,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cold_hands_and_feets",
+            "target": "abnormal_menstruation",
+            "value": 0.6802593518671569,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "restlessness",
+            "value": 0.4483370553150828,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "fast_heart_rate",
+            "value": 0.44162929114730476,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "puffy_face_and_eyes",
+            "value": 0.6604419678777974,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "enlarged_thyroid",
+            "value": 0.6798170610723496,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "brittle_nails",
+            "value": 0.6798170610723496,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "swollen_extremeties",
+            "value": 0.6798170610723496,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "muscle_weakness",
+            "value": 0.46865164504917706,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "depression",
+            "value": 0.46865164504917795,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "irritability",
+            "value": 0.6752395396397348,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mood_swings",
+            "target": "abnormal_menstruation",
+            "value": 0.9736542181193674,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "restlessness",
+            "value": 0.6500422732865966,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "irregular_sugar_level",
+            "value": 0.45416260442676026,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "excessive_hunger",
+            "value": 0.41638683488279454,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "increased_appetite",
+            "value": 0.4675587043018757,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "polyuria",
+            "value": 0.4675587043018757,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weight_loss",
+            "target": "blood_in_sputum",
+            "value": 0.4675587043018773,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "irregular_sugar_level",
+            "value": 0.6604419678777969,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "fast_heart_rate",
+            "value": 0.4416292911473042,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "obesity",
+            "value": 0.44833705531508317,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "excessive_hunger",
+            "value": 0.6453607186770154,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "muscle_weakness",
+            "value": 0.46865164504917756,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "abnormal_menstruation",
+            "value": 0.46186161628739203,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "increased_appetite",
+            "value": 0.67981706107235,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "restlessness",
+            "target": "polyuria",
+            "value": 0.67981706107235,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "irregular_sugar_level",
+            "value": 0.45416260442675976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "yellow_urine",
+            "value": 0.45416260442675993,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "puffy_face_and_eyes",
+            "value": 0.45416260442675976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "enlarged_thyroid",
+            "value": 0.4675587043018774,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "brittle_nails",
+            "value": 0.4675587043018774,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "swollen_extremeties",
+            "value": 0.4675587043018774,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "increased_appetite",
+            "value": 0.46755870430187624,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "polyuria",
+            "value": 0.46755870430187624,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "receiving_blood_transfusion",
+            "value": 0.46755870430187757,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "lethargy",
+            "target": "receiving_unsterile_injections",
+            "value": 0.46755870430187757,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "patches_in_throat",
+            "target": "extra_marital_contacts",
+            "value": 0.887435049955755,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irregular_sugar_level",
+            "target": "blurred_and_distorted_vision",
+            "value": 0.5318862896589751,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irregular_sugar_level",
+            "target": "obesity",
+            "value": 0.6604419678777974,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irregular_sugar_level",
+            "target": "excessive_hunger",
+            "value": 0.4508917601730404,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irregular_sugar_level",
+            "target": "increased_appetite",
+            "value": 0.9742876801529885,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irregular_sugar_level",
+            "target": "polyuria",
+            "value": 0.9742876801529885,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "breathlessness",
+            "value": 0.5899935771005688,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "swelled_lymph_nodes",
+            "value": 0.4533011213310191,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "malaise",
+            "value": 0.4553724974684285,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "phlegm",
+            "value": 0.7295837431497357,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "throat_irritation",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "redness_of_eyes",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "sinus_pressure",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "runny_nose",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "congestion",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "chest_pain",
+            "value": 0.6778474914536132,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "loss_of_smell",
+            "value": 0.41467896239237434,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "rusty_sputum",
+            "value": 0.4146789623923745,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cough",
+            "target": "blood_in_sputum",
+            "value": 0.4146789623923743,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "high_fever",
+            "target": "swelled_lymph_nodes",
+            "value": 0.4142150689117663,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "high_fever",
+            "target": "malaise",
+            "value": 0.46477987210953253,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "high_fever",
+            "target": "phlegm",
+            "value": 0.41854880245226805,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sunken_eyes",
+            "target": "dehydration",
+            "value": 0.8874350499557548,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "sweating",
+            "value": 0.5117961736104369,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "phlegm",
+            "value": 0.5175804370520201,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "chest_pain",
+            "value": 0.5390579137685427,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "mucoid_sputum",
+            "value": 0.4574955863093919,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "rusty_sputum",
+            "value": 0.47098799014421516,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "breathlessness",
+            "target": "blood_in_sputum",
+            "value": 0.4709879901442153,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sweating",
+            "target": "fast_heart_rate",
+            "value": 0.5258911603921398,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "indigestion",
+            "target": "stiff_neck",
+            "value": 0.4552983738856873,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "indigestion",
+            "target": "passage_of_gases",
+            "value": 0.6309937419263248,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "indigestion",
+            "target": "internal_itching",
+            "value": 0.630993741926325,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "indigestion",
+            "target": "depression",
+            "value": 0.4485231427232552,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "indigestion",
+            "target": "visual_disturbances",
+            "value": 0.6697020466072204,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellowish_skin",
+            "target": "dark_urine",
+            "value": 0.7102345025508467,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellowish_skin",
+            "target": "nausea",
+            "value": 0.40561017455991877,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellowish_skin",
+            "target": "loss_of_appetite",
+            "value": 0.5443470490448011,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellowish_skin",
+            "target": "abdominal_pain",
+            "value": 0.7335799149922833,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellowish_skin",
+            "target": "yellowing_of_eyes",
+            "value": 0.7157685235738755,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "loss_of_appetite",
+            "value": 0.45693390764623526,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "abdominal_pain",
+            "value": 0.6655002550026092,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "yellow_urine",
+            "value": 0.4003509229324827,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "yellowing_of_eyes",
+            "value": 0.6070568939076725,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "acute_liver_failure",
+            "value": 0.4003509229324826,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "receiving_blood_transfusion",
+            "value": 0.4121944210758703,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "receiving_unsterile_injections",
+            "value": 0.4121944210758703,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "coma",
+            "value": 0.41219442107587057,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dark_urine",
+            "target": "stomach_bleeding",
+            "value": 0.41219442107587057,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "nausea",
+            "target": "loss_of_appetite",
+            "value": 0.4517233988270652,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "nausea",
+            "target": "yellowing_of_eyes",
+            "value": 0.46045401779340916,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_appetite",
+            "target": "abdominal_pain",
+            "value": 0.4864448392465659,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_appetite",
+            "target": "mild_fever",
+            "value": 0.4813973759420271,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_appetite",
+            "target": "yellowing_of_eyes",
+            "value": 0.7679888666258504,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_appetite",
+            "target": "malaise",
+            "value": 0.4084421767025995,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_behind_the_eyes",
+            "target": "back_pain",
+            "value": 0.717104685826821,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_behind_the_eyes",
+            "target": "muscle_pain",
+            "value": 0.4576465055798516,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_behind_the_eyes",
+            "target": "red_spots_over_body",
+            "value": 0.6706472666424923,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "back_pain",
+            "target": "weakness_in_limbs",
+            "value": 0.6012994212375691,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "back_pain",
+            "target": "neck_pain",
+            "value": 0.4209818679753359,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "back_pain",
+            "target": "red_spots_over_body",
+            "value": 0.46865164504917856,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "pain_during_bowel_movements",
+            "value": 0.6604419678777983,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "pain_in_anal_region",
+            "value": 0.6604419678777983,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "bloody_stool",
+            "value": 0.6604419678777984,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "irritation_in_anus",
+            "value": 0.6604419678777984,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "toxic_look_(typhos)",
+            "value": 0.6604419678777982,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "constipation",
+            "target": "belly_pain",
+            "value": 0.660441967877798,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "abdominal_pain",
+            "target": "yellowing_of_eyes",
+            "value": 0.5273932096103,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "diarrhoea",
+            "target": "toxic_look_(typhos)",
+            "value": 0.40276588906135324,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "diarrhoea",
+            "target": "belly_pain",
+            "value": 0.4027658890613532,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mild_fever",
+            "target": "swelled_lymph_nodes",
+            "value": 0.6228299671391364,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mild_fever",
+            "target": "malaise",
+            "value": 0.4126629880731193,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "mild_fever",
+            "target": "blood_in_sputum",
+            "value": 0.5678106758290421,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellow_urine",
+            "target": "receiving_blood_transfusion",
+            "value": 0.974287680152987,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "yellow_urine",
+            "target": "receiving_unsterile_injections",
+            "value": 0.974287680152987,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acute_liver_failure",
+            "target": "coma",
+            "value": 0.9742876801529868,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "acute_liver_failure",
+            "target": "stomach_bleeding",
+            "value": 0.9742876801529868,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelling_of_stomach",
+            "target": "distention_of_abdomen",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelling_of_stomach",
+            "target": "history_of_alcohol_consumption",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelling_of_stomach",
+            "target": "fluid_overload.1",
+            "value": 0.9465879524125678,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "malaise",
+            "value": 0.6628068198555129,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "phlegm",
+            "value": 0.6410821449492906,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "throat_irritation",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "redness_of_eyes",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "sinus_pressure",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "runny_nose",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "congestion",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "chest_pain",
+            "value": 0.42027225562365517,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "loss_of_smell",
+            "value": 0.5424387735066336,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelled_lymph_nodes",
+            "target": "blood_in_sputum",
+            "value": 0.5730162112432583,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "malaise",
+            "target": "phlegm",
+            "value": 0.6557320244305207,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "malaise",
+            "target": "chest_pain",
+            "value": 0.41470250592094365,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "malaise",
+            "target": "red_spots_over_body",
+            "value": 0.5315105221281824,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "excessive_hunger",
+            "value": 0.8164849126735126,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "drying_and_tingling_lips",
+            "value": 0.5318862896589751,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "slurred_speech",
+            "value": 0.5475313538764321,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "irritability",
+            "value": 0.5122864356682184,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "increased_appetite",
+            "value": 0.5475313538764304,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "polyuria",
+            "value": 0.5475313538764304,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "visual_disturbances",
+            "value": 0.5318862896589753,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blurred_and_distorted_vision",
+            "target": "palpitations",
+            "value": 0.5475313538764321,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "throat_irritation",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "redness_of_eyes",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "sinus_pressure",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "runny_nose",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "congestion",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "chest_pain",
+            "value": 0.6858856465914687,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "loss_of_smell",
+            "value": 0.5678106758290407,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "rusty_sputum",
+            "value": 0.5374715302482536,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "phlegm",
+            "target": "blood_in_sputum",
+            "value": 0.5678106758290408,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "redness_of_eyes",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "sinus_pressure",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "runny_nose",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "congestion",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "throat_irritation",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "redness_of_eyes",
+            "target": "sinus_pressure",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "redness_of_eyes",
+            "target": "runny_nose",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "redness_of_eyes",
+            "target": "congestion",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "redness_of_eyes",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "redness_of_eyes",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sinus_pressure",
+            "target": "runny_nose",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sinus_pressure",
+            "target": "congestion",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sinus_pressure",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "sinus_pressure",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "runny_nose",
+            "target": "congestion",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "runny_nose",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "runny_nose",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "congestion",
+            "target": "loss_of_smell",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "congestion",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weakness_in_limbs",
+            "target": "neck_pain",
+            "value": 0.6405373830625031,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weakness_in_limbs",
+            "target": "dizziness",
+            "value": 0.5207379096450024,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weakness_in_limbs",
+            "target": "loss_of_balance",
+            "value": 0.5158126369623466,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "fast_heart_rate",
+            "target": "muscle_weakness",
+            "value": 0.46167966998475496,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "fast_heart_rate",
+            "target": "abnormal_menstruation",
+            "value": 0.4549553982686567,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "fast_heart_rate",
+            "target": "rusty_sputum",
+            "value": 0.7074812089497136,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_during_bowel_movements",
+            "target": "pain_in_anal_region",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_during_bowel_movements",
+            "target": "bloody_stool",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_during_bowel_movements",
+            "target": "irritation_in_anus",
+            "value": 0.946587952412568,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_in_anal_region",
+            "target": "bloody_stool",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pain_in_anal_region",
+            "target": "irritation_in_anus",
+            "value": 0.946587952412568,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bloody_stool",
+            "target": "irritation_in_anus",
+            "value": 0.9465879524125681,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "neck_pain",
+            "target": "knee_pain",
+            "value": 0.6604419678777982,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "neck_pain",
+            "target": "hip_joint_pain",
+            "value": 0.6604419678777982,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "neck_pain",
+            "target": "swelling_joints",
+            "value": 0.448337055315083,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "neck_pain",
+            "target": "painful_walking",
+            "value": 0.448337055315083,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "puffy_face_and_eyes",
+            "value": 0.5369626202515739,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "enlarged_thyroid",
+            "value": 0.552754768695445,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "brittle_nails",
+            "value": 0.552754768695445,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "swollen_extremeties",
+            "value": 0.552754768695445,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "loss_of_balance",
+            "value": 0.5917670107028655,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "dizziness",
+            "target": "lack_of_concentration",
+            "value": 0.5051085427282594,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cramps",
+            "target": "bruising",
+            "value": 0.9465879524125684,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cramps",
+            "target": "obesity",
+            "value": 0.6604419678777977,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cramps",
+            "target": "swollen_legs",
+            "value": 0.9465879524125681,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cramps",
+            "target": "swollen_blood_vessels",
+            "value": 0.9181329794974569,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "cramps",
+            "target": "prominent_veins_on_calf",
+            "value": 0.9465879524125682,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bruising",
+            "target": "obesity",
+            "value": 0.660441967877798,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bruising",
+            "target": "swollen_legs",
+            "value": 0.9465879524125684,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bruising",
+            "target": "swollen_blood_vessels",
+            "value": 0.9181329794974569,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bruising",
+            "target": "prominent_veins_on_calf",
+            "value": 0.9465879524125684,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "obesity",
+            "target": "swollen_legs",
+            "value": 0.6604419678777979,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "obesity",
+            "target": "swollen_blood_vessels",
+            "value": 0.6405373830624997,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "obesity",
+            "target": "increased_appetite",
+            "value": 0.6798170610723505,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "obesity",
+            "target": "polyuria",
+            "value": 0.6798170610723505,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "obesity",
+            "target": "prominent_veins_on_calf",
+            "value": 0.660441967877798,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_legs",
+            "target": "swollen_blood_vessels",
+            "value": 0.9181329794974569,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_legs",
+            "target": "prominent_veins_on_calf",
+            "value": 0.9465879524125682,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_blood_vessels",
+            "target": "prominent_veins_on_calf",
+            "value": 0.9181329794974569,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "enlarged_thyroid",
+            "value": 0.9742876801529893,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "brittle_nails",
+            "value": 0.9742876801529893,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "swollen_extremeties",
+            "value": 0.9742876801529893,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "depression",
+            "value": 0.6892902258194515,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "irritability",
+            "value": 0.4717670842916119,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "puffy_face_and_eyes",
+            "target": "abnormal_menstruation",
+            "value": 0.6802593518671571,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "enlarged_thyroid",
+            "target": "brittle_nails",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "enlarged_thyroid",
+            "target": "swollen_extremeties",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "enlarged_thyroid",
+            "target": "depression",
+            "value": 0.7074812089497148,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "enlarged_thyroid",
+            "target": "irritability",
+            "value": 0.484217437931196,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "enlarged_thyroid",
+            "target": "abnormal_menstruation",
+            "value": 0.6982120021884463,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "brittle_nails",
+            "target": "swollen_extremeties",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "brittle_nails",
+            "target": "depression",
+            "value": 0.7074812089497148,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "brittle_nails",
+            "target": "irritability",
+            "value": 0.484217437931196,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "brittle_nails",
+            "target": "abnormal_menstruation",
+            "value": 0.6982120021884463,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_extremeties",
+            "target": "depression",
+            "value": 0.7074812089497148,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_extremeties",
+            "target": "irritability",
+            "value": 0.484217437931196,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swollen_extremeties",
+            "target": "abnormal_menstruation",
+            "value": 0.6982120021884463,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "drying_and_tingling_lips",
+            "value": 0.4784417882610182,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "slurred_speech",
+            "value": 0.49106829328468005,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "irritability",
+            "value": 0.7027152214952478,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "increased_appetite",
+            "value": 0.4641933655543037,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "polyuria",
+            "value": 0.4641933655543037,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "visual_disturbances",
+            "value": 0.4508917601730397,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "excessive_hunger",
+            "target": "palpitations",
+            "value": 0.49106829328468005,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "drying_and_tingling_lips",
+            "target": "slurred_speech",
+            "value": 0.9742876801529895,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "drying_and_tingling_lips",
+            "target": "irritability",
+            "value": 0.4717670842916119,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "drying_and_tingling_lips",
+            "target": "palpitations",
+            "value": 0.9742876801529895,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "slurred_speech",
+            "target": "irritability",
+            "value": 0.4842174379311959,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "slurred_speech",
+            "target": "palpitations",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "knee_pain",
+            "target": "hip_joint_pain",
+            "value": 0.946587952412568,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "knee_pain",
+            "target": "swelling_joints",
+            "value": 0.6604419678777993,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "knee_pain",
+            "target": "painful_walking",
+            "value": 0.6604419678777992,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "hip_joint_pain",
+            "target": "swelling_joints",
+            "value": 0.6604419678777992,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "hip_joint_pain",
+            "target": "painful_walking",
+            "value": 0.6604419678777992,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_weakness",
+            "target": "stiff_neck",
+            "value": 0.4416292911473034,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_weakness",
+            "target": "swelling_joints",
+            "value": 0.44162929114730315,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_weakness",
+            "target": "movement_stiffness",
+            "value": 0.6515310119032008,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_weakness",
+            "target": "abnormal_menstruation",
+            "value": 0.4813327322243695,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "muscle_weakness",
+            "target": "painful_walking",
+            "value": 0.44162929114730315,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stiff_neck",
+            "target": "swelling_joints",
+            "value": 0.44833705531508294,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stiff_neck",
+            "target": "movement_stiffness",
+            "value": 0.6604419678777984,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stiff_neck",
+            "target": "depression",
+            "value": 0.4416292911473048,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stiff_neck",
+            "target": "visual_disturbances",
+            "value": 0.6604419678777977,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "stiff_neck",
+            "target": "painful_walking",
+            "value": 0.44833705531508294,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelling_joints",
+            "target": "movement_stiffness",
+            "value": 0.6604419678777985,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "swelling_joints",
+            "target": "painful_walking",
+            "value": 0.9452896253205051,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "movement_stiffness",
+            "target": "painful_walking",
+            "value": 0.6604419678777985,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "spinning_movements",
+            "target": "loss_of_balance",
+            "value": 0.5158126369623456,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "spinning_movements",
+            "target": "unsteadiness",
+            "value": 0.9181329794974571,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_balance",
+            "target": "unsteadiness",
+            "value": 0.5318862896589743,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_balance",
+            "target": "lack_of_concentration",
+            "value": 0.5318862896589741,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "weakness_of_one_body_side",
+            "target": "altered_sensorium",
+            "value": 0.9181329794974589,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "loss_of_smell",
+            "target": "muscle_pain",
+            "value": 0.4842174379311952,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bladder_discomfort",
+            "target": "foul_smell_of urine",
+            "value": 0.8888514513597207,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "bladder_discomfort",
+            "target": "continuous_feel_of_urine",
+            "value": 0.9465879524125678,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "foul_smell_of urine",
+            "target": "continuous_feel_of_urine",
+            "value": 0.8888514513597209,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "passage_of_gases",
+            "target": "internal_itching",
+            "value": 0.9465879524125683,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "toxic_look_(typhos)",
+            "target": "belly_pain",
+            "value": 0.9465879524125682,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "depression",
+            "target": "irritability",
+            "value": 0.6651684874640411,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "depression",
+            "target": "abnormal_menstruation",
+            "value": 0.4813327322243686,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "depression",
+            "target": "visual_disturbances",
+            "value": 0.6515310119032016,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irritability",
+            "target": "abnormal_menstruation",
+            "value": 0.6935106191435909,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irritability",
+            "target": "visual_disturbances",
+            "value": 0.4445286879711659,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "irritability",
+            "target": "palpitations",
+            "value": 0.4842174379311959,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "increased_appetite",
+            "target": "polyuria",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "family_history",
+            "target": "mucoid_sputum",
+            "value": 0.6604419678777976,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "receiving_blood_transfusion",
+            "target": "receiving_unsterile_injections",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "coma",
+            "target": "stomach_bleeding",
+            "value": 1.0,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "distention_of_abdomen",
+            "target": "history_of_alcohol_consumption",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "distention_of_abdomen",
+            "target": "fluid_overload.1",
+            "value": 0.9465879524125678,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "history_of_alcohol_consumption",
+            "target": "fluid_overload.1",
+            "value": 0.9465879524125678,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pus_filled_pimples",
+            "target": "blackheads",
+            "value": 0.8874350499557535,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "pus_filled_pimples",
+            "target": "scurring",
+            "value": 0.8874350499557534,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blackheads",
+            "target": "scurring",
+            "value": 0.8874350499557534,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "skin_peeling",
+            "target": "silver_like_dusting",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "skin_peeling",
+            "target": "small_dents_in_nails",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "skin_peeling",
+            "target": "inflammatory_nails",
+            "value": 0.946587952412568,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "silver_like_dusting",
+            "target": "small_dents_in_nails",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "silver_like_dusting",
+            "target": "inflammatory_nails",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "small_dents_in_nails",
+            "target": "inflammatory_nails",
+            "value": 0.9465879524125679,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blister",
+            "target": "red_sore_around_nose",
+            "value": 0.9465879524125682,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "blister",
+            "target": "yellow_crust_ooze",
+            "value": 0.9465879524125683,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "red_sore_around_nose",
+            "target": "yellow_crust_ooze",
+            "value": 0.9465879524125683,
+            "type": "symptom-symptom"
+        },
+        {
+            "source": "Chickenpox",
+            "target": "Dengue",
+            "value": 0.5646261172908004,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Hepatitis A",
+            "value": 0.6798544731400163,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Hepatitis B",
+            "value": 0.5416562534684402,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Hepatitis C",
+            "value": 0.6143881469665371,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Hepatitis D",
+            "value": 0.7559289460184544,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Hepatitis E",
+            "value": 0.6324870774294413,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Chronic Cholestasis",
+            "target": "Jaundice",
+            "value": 0.5345224838248488,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Common Cold",
+            "target": "Pneumonia",
+            "value": 0.5020230884425702,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Dengue",
+            "target": "Malaria",
+            "value": 0.5707290208311769,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "Hepatitis D",
+            "value": 0.7977107996808996,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis A",
+            "target": "Hepatitis E",
+            "value": 0.6633412237406149,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "Hepatitis D",
+            "value": 0.572248461825175,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis B",
+            "target": "Jaundice",
+            "value": 0.5014406067480336,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "Hepatitis D",
+            "value": 0.6790894872232296,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis C",
+            "target": "Hepatitis E",
+            "value": 0.5651234462574475,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "Hepatitis E",
+            "value": 0.8296110643128035,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis D",
+            "target": "Jaundice",
+            "value": 0.5892556509887895,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Hepatitis E",
+            "target": "Jaundice",
+            "value": 0.5816097323202118,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Malaria",
+            "target": "Typhoid",
+            "value": 0.6357293484043672,
+            "type": "disease-disease"
+        },
+        {
+            "source": "Pneumonia",
+            "target": "Tuberculosis",
+            "value": 0.6667999983382766,
+            "type": "disease-disease"
+        }
+    ]
+}
